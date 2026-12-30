@@ -1,0 +1,8 @@
+{
+  "name": "LAF-US CI",
+  "description": "Starter continuous integration workflow for LAF-US repositories.",
+  "iconName": "octicon terminal",
+  "categories": [
+    "continuous-integration"
+  ]
+}
