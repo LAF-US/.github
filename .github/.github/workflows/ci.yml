@@ -1,0 +1,24 @@
+name: Reusable CI
+
+on:
+  workflow_call:
+    inputs:
+      runs-on:
+        description: GitHub Actions runner used for the job
+        required: false
+        type: string
+        default: ubuntu-latest
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ${{ inputs.runs-on }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Run tests
+        run: |
+          echo "Add project build and test commands here."
